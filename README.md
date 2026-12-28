@@ -1,45 +1,49 @@
 <p align="center">
-  <a href="https://casoukmilert.github.io/erpnext/"><img src="https://github.com/casoukmilert/erpnext/raw/main/docs/assets/banner.svg" alt="ERPNext" width="100%"></a>
+  <a href="https://casoukmilert.github.io/chatgpt-prompts/"><img src="docs/assets/banner.svg" alt="ChatGPT提示词" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://casoukmilert.github.io/erpnext/"><b>⬆ Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://casoukmilert.github.io/chatgpt-prompts/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
 <div align="center">
 
-# ERPNext
+# ChatGPT提示词
 
-**Free and open-source ERP — full stack, no locked modules**
+**A searchable library of 5,000+ Chinese AI prompts**
 
-🔥 **The strongest erpnext** — 100% self-tested · always-latest releases + free beta channel
+🔥 **ChatGPT提示词** — self-tested · always-latest releases + free beta
 
-[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/casoukmilert/erpnext/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/casoukmilert/chatgpt-prompts/releases)
 [![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-erpnext-7c3aed?style=flat-square)](https://github.com/casoukmilert/erpnext)
+[![keyword](https://img.shields.io/badge/keyword-chatgpt-prompts-7c3aed?style=flat-square)](https://github.com/casoukmilert/chatgpt-prompts)
 [![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
 
 </div>
 
 ---
 
-## What it is
+## 它是什么
 
+A searchable library of 5,000+ Chinese AI prompts — ChatGPT提示词 工具。5,000+ categorized Chinese prompts；Full-text search；Tags and categories。
 
-Rather than splitting back-office workflows across paywalled vendor tiers, growing organizations deploy erpnext as a community-licensed enterprise resource platform with every operational domain included from initial setup. Double-entry financial ledgers, warehouse stock control, manufacturing schedules, human-resource payroll, and service desks run cohesively inside erpnext atop a customizable low-code document framework.
+- 5,000+ categorized Chinese prompts
+- Full-text search
+- Tags and categories
+- One-click copy
 
-## Quick start
+## 快速开始
 
 ```bash
-git clone https://github.com/casoukmilert/erpnext
-cd erpnext
-python -m erpnext info
+git clone https://github.com/casoukmilert/chatgpt-prompts
+cd chatgpt-prompts
+python -m chatgpt_prompts search 绘画
 ```
 
-## FAQ
+## 常见问题
 
-**What is erpnext?** — Free and open-source ERP — full stack, no locked modules
-**Is it self-hosted?** — Yes — it runs on your machine.
-**Is there a free beta?** — Yes — in the Telegram group.
+**ChatGPT提示词 是什么？** — A searchable library of 5,000+ Chinese AI prompts
+**本地运行吗？** — 是，全部本地。
+**有免费内测吗？** — 有，在 Telegram 群。
 
-## License
+## 许可
 
 MIT
