@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://casoukmilert.github.io/chatgpt-prompts/sitemap.xml
