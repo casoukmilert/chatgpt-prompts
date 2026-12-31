@@ -1,0 +1,10 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/BaYue-SYJ/shuixian-prompts (MIT License)
+- Changes: renamed project identifiers to chatgpt-prompts, replaced site links with this repository's
+  landing page, rewrote README, replaced docs landing page, removed upstream screenshot/QR docs.
+- Note: illustration images referenced by the static site remain hosted on the upstream
+  public image bucket (r2.qqsrc.com) by absolute URL; no image binaries were added here.
+- Upstream LICENSE is retained.
